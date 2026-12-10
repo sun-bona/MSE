@@ -1,0 +1,14 @@
+/* Colors are ASSUMED (the page text gave no CSS). Replace with values sampled
+   from the original site and the whole UI updates. */
+:root {
+  --brand: #0b5ea8;
+  --brand-dark: #08457b;
+  --accent: #e8731a;
+  --text: #333;
+  --muted: #6b7280;
+  --bg: #fff;
+  --bg-soft: #f3f6fa;
+  --border: #dde3ea;
+  --container-max: 1140px;
+  --font-body: 'Noto Sans Khmer', 'Roboto', system-ui, sans-serif;
+}

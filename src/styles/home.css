@@ -1,0 +1,44 @@
+/* Hero */
+.hero { position: relative; }
+.hero-slide { height: 420px; color: #fff; }
+.hero-slide-0 { background: linear-gradient(110deg, #08457b, #0b5ea8 60%, #3b8fd6); }
+.hero-slide-1 { background: linear-gradient(110deg, #1d6b3a, #2f9a58 60%, #7cc58f); }
+.hero-slide-2 { background: linear-gradient(110deg, #a8480b, #e8731a 60%, #f4b06d); }
+.hero-caption h2 { font-size: 2.4rem; font-weight: 700; text-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.hero-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: -42px; position: relative; z-index: 5; padding: 0; }
+.hero-tabs button {
+  flex: 1 1 130px; border: 0; padding: 10px 8px; font-size: .85rem; color: #fff;
+  background: rgba(0,0,0,.45); border-bottom: 3px solid transparent;
+}
+.hero-tabs button:hover { background: rgba(0,0,0,.6); }
+.hero-tabs button.active { background: var(--accent); }
+
+/* Three home panels */
+.home-panels { padding: 48px 12px 24px; }
+.home-card { background: #fff; border: 1px solid var(--border); height: 100%; display: flex; flex-direction: column; }
+.home-card-title { font-size: 1.05rem; font-weight: 700; color: #fff; background: var(--brand); margin: 0; padding: 10px 14px; }
+.home-card-img { aspect-ratio: 16 / 10; overflow: hidden; background: var(--bg-soft); }
+.home-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.home-card-body { position: relative; padding: 14px 54px 14px 14px; font-size: .9rem; flex: 1; }
+.home-card-body p { margin: 0; display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.home-card-next {
+  position: absolute; right: 12px; bottom: 12px; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center; background: var(--accent); color: #fff; font-size: .8rem;
+}
+.home-card-next:hover { background: var(--brand); color: #fff; }
+
+/* Contact + stats */
+.home-info { padding: 24px 12px 56px; }
+.contact-box { background: var(--bg-soft); border-left: 4px solid var(--accent); padding: 18px 20px; }
+.contact-box h6 { font-weight: 700; }
+.contact-box .phone { font-size: 1.6rem; font-weight: 700; color: var(--brand); margin: .4rem 0; }
+.contact-box .complaint { font-size: .95rem; }
+.visitor-stats { width: 100%; font-size: .9rem; }
+.visitor-stats td { padding: 6px 10px; border: 1px solid var(--border); }
+.visitor-stats td:nth-child(even) { font-weight: 700; color: var(--brand); }
+
+@media (max-width: 767.98px) {
+  .hero-slide { height: 260px; }
+  .hero-caption h2 { font-size: 1.5rem; }
+  .hero-tabs { margin-top: 0; }
+}

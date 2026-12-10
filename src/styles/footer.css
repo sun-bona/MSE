@@ -1,0 +1,6 @@
+.site-footer { background: var(--brand-dark); color: #e6eef7; padding: 36px 0; font-size: .9rem; }
+.site-footer a { color: #fff; }
+.site-footer a:hover { color: var(--accent); }
+.site-footer h6 { font-weight: 700; color: #fff; }
+.site-footer svg { margin-right: 6px; color: var(--accent); }
+.footer-logo { max-height: 70px; width: auto; }

@@ -1,0 +1,19 @@
+html, body { overflow-x: hidden; }
+body { font-family: var(--font-body); color: var(--text); background: var(--bg); line-height: 1.7; }
+a { color: var(--brand); text-decoration: none; }
+a:hover { color: var(--accent); }
+img { max-width: 100%; height: auto; }
+main { min-height: 60vh; }
+
+.btn-brand, .btn-brand:focus { background: var(--brand); border-color: var(--brand); color: #fff; }
+.btn-brand:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.page-banner { background: linear-gradient(90deg, var(--brand-dark), var(--brand)); color: #fff; padding: 28px 0; }
+.page-banner h1 { font-size: 1.6rem; margin: 0; }
+.section-body { padding: 36px 12px 56px; }
+
+.go-top {
+  position: fixed; right: 18px; bottom: 18px; width: 42px; height: 42px; border: 0; border-radius: 50%;
+  background: var(--brand); color: #fff; display: grid; place-items: center; z-index: 1050; opacity: .9;
+}
+.go-top:hover { background: var(--accent); }
