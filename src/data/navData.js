@@ -58,11 +58,16 @@ export const topLinks = [
   { label: { kh: 'បណ្តាញផែនទី', en: 'Site Map' }, path: 'page/site-map' },
 ];
 
+
+////បញ្ហារមើលក្នុង SectionPage.jsx ហេតុអ្វីបានជា បិត 
+
+
 // Flat lookup used by SectionPage to find a page title from its URL
-export const findNavLabel = (path) => {
-  for (const item of navItems) {
-    if (item.path === path) return item.label;
-    for (const c of item.children || []) if (c.path === path) return c.label;
-  }
-  return null;
-};
+// export const findNavLabel = (path) => {
+//   for (const item of navItems) {
+//     if (item.path === path) return item.label;
+//     for (const c of item.children || []) if (c.path === path) return c.label;
+//   }
+//   return null;
+// };
+

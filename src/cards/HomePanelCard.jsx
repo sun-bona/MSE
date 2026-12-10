@@ -13,9 +13,9 @@ export default function HomePanelCard({ panel }) {
       </div>
       <div className="home-card-body">
         <p>{t(panel.text)}</p>
-        <Link to={`/${lang}/${panel.path}`} className="home-card-next" aria-label={t(panel.title)}>
+        {/* <Link to={`/${lang}/${panel.path}`} className="home-card-next" aria-label={t(panel.title)}>
           <FaChevronRight />
-        </Link>
+        </Link> */}
       </div>
     </article>
   );

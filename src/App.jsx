@@ -1,7 +1,7 @@
 import { Routes, Route, Navigate } from 'react-router-dom';
 import MainLayout from './layouts/MainLayout.jsx';
 import Home from './page/Home.jsx';
-import SectionPage from './page/SectionPage.jsx';
+// import SectionPage from './page/SectionPage.jsx';
 import ClientPage from './page/ClientPage.jsx';
 import ContactPage from './page/ContactPage.jsx';
 import LoanRequestPage from './page/LoanRequestPage.jsx';
@@ -11,6 +11,14 @@ import SiteMapPage from './page/SiteMapPage.jsx';
 import MissionVisionPage from './page/AboutSubPage/MissionVisionPage.jsx';
 import NotFound from './page/NotFound.jsx';
 import MseBrandingPage from './page/AboutSubPage/MseBrandingPage.jsx';
+import HistoryPage from './page/AboutSubPage/HistoryPage.jsx';
+import ShareholdersPage from './page/AboutSubPage/ShareholdersPage.jsx';
+import BoardOfDirectorsPage from './page/AboutSubPage/BoardOfDirectorsPage.jsx';
+import ChairmanMessagePage from './page/AboutSubPage/ChairmanMessagePage.jsx';
+import CEOMessagePage from './page/AboutSubPage/CEOMessagePage.jsx';
+import ManagementPage from './page/AboutSubPage/ManagementPage.jsx';
+import OrganizationChartPage from './page/AboutSubPage/OrganizationChartPage.jsx';
+import AwardsLicensesPage from './page/AboutSubPage/AwardsLicensesPage.jsx';
 
 export default function App() {
   return (
@@ -27,7 +35,15 @@ export default function App() {
         <Route path="page/site-map" element={<SiteMapPage />} />
         <Route path="about-us/mission-vision" element={<MissionVisionPage />} />
         <Route path="about-us/futaba-branding" element={<MseBrandingPage />} />
-        <Route path=":section/:slug" element={<SectionPage />} />
+        <Route path="about-us/history" element={<HistoryPage />} />
+        <Route path="about-us/shareholders" element={<ShareholdersPage />} />
+        <Route path="about-us/board-of-directors" element={<BoardOfDirectorsPage />} />
+        <Route path="about-us/chairman-message" element={<ChairmanMessagePage />} />
+        <Route path="about-us/president-message" element={<CEOMessagePage />} />
+        <Route path="about-us/management" element={<ManagementPage />} />
+        <Route path="about-us/organization-chart" element={<OrganizationChartPage />} />
+        <Route path="about-us/awards-licenses" element={<AwardsLicensesPage />} />
+        {/* <Route path=":section/:slug" element={<SectionPage />} /> */}
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

@@ -11,6 +11,7 @@ export default function Footer() {
         <div className="row g-4 align-items-start">
           <div className="col-12 col-md-4 text-center text-md-start">
             <img src={siteInfo.logoBottom} alt={siteInfo.name} className="footer-logo" />
+            <h4 className="brand-title text-light fw-bold pt-3">{siteInfo.name}</h4>
           </div>
           <div className="col-12 col-md-4">
             <h6><FaClock /> {t(siteInfo.hoursTitle)}</h6>
