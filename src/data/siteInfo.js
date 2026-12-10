@@ -1,9 +1,9 @@
-// import logo from "../assets/images/logo.png";
+import logo from "../assets/images/logo.png";
 
 export const siteInfo = {
-  name: 'Futaba Microfinance Plc',
+  name: 'MSE Capital PLC',
   logo: 'https://www.futabamfi.com.kh/images/logo.png',
-  // logo: logo,
+  logo: logo,
   logoBottom: 'https://www.futabamfi.com.kh/images/logo-bottom.png',
   facebook: 'https://www.facebook.com/Futaba-Microfinance-Plc-757895037662001/?fref=ts',
   email: 'info@futabamfi.com.kh',

@@ -22,4 +22,19 @@
   .main-nav .nav-link { padding: .6rem .5rem; }
   .main-nav .nav-link:hover, .main-nav .nav-link.active { box-shadow: none; }
   .main-nav .brand img { height: 50px; }
+  .main-nav .brand {
+    display: flex;
+    width: 75px;
+    object-fit: cover;
+    }
+  .main-nav .brand-title {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding-top: 0 !important;
+    font-size: clamp(1rem, 4.5vw, 1.1rem);
+    line-height: 1.2;
+    text-align: left;
+  }
+  .main-nav .navbar-toggler { flex-shrink: 0; margin-left: .5rem; }
 }

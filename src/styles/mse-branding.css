@@ -1,0 +1,98 @@
+.fb-page {
+  --fb-line: color-mix(in srgb, var(--brand) 55%, #fff);
+  background: var(--bg-soft);
+  padding: 20px 0 80px;
+  font-family: var(--font-body);
+}
+
+.fb-breadcrumb {
+  color: var(--brand);
+  font-size: .9rem;
+  margin: 0;
+  padding-bottom: 10px;
+  border-bottom: 1.5px dashed var(--brand);
+}
+.fb-title {
+  color: var(--brand);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 18px 0 40px 16px;
+}
+
+/* Two-column layout: big card left, two small cards right */
+.fb-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: 0 70px;
+  align-items: stretch;
+}
+.fb-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 180px;
+}
+
+/* Card with circular icon on top */
+.fb-card-wrap { position: relative; padding-top: 94px; }
+.fb-icon {
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: 2;
+  width: 90px; height: 90px; border-radius: 50%;
+  background: #fff; color: var(--brand); font-size: 2.2rem;
+  display: grid; place-items: center;
+  border: 3px solid var(--brand);
+  box-shadow: -6px -3px 0 -1px var(--brand-dark), 0 4px 14px rgba(0, 0, 0, .12);
+}
+.fb-dot {
+  position: absolute; top: 116px; left: 50%; transform: translateX(-50%); z-index: 3;
+  width: 11px; height: 11px; border-radius: 50%; background: var(--accent);
+}
+.fb-card {
+  position: relative;
+  border: 1.5px solid var(--fb-line);
+  border-radius: 20px;
+  padding: 42px 30px 30px;
+  background: transparent;
+}
+.fb-card h2 {
+  text-align: center;
+  color: var(--brand);
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 0 0 18px;
+}
+.fb-card p {
+  color: #222;
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: justify;
+  text-justify: inter-character;
+  margin: 0 0 6px;
+}
+.fb-leaf { color: var(--accent); font-size: .9rem; transform: rotate(-20deg); }
+
+/* Main card fills the full column height */
+.fb-main { display: flex; flex-direction: column; }
+.fb-main .fb-card { flex: 1; }
+
+/* Small cards */
+.fb-small .fb-card { padding-top: 34px; }
+.fb-small h2 { font-size: 1.25rem; margin-bottom: 12px; }
+.fb-small p { font-size: .95rem; }
+.fb-small .fb-slogan {
+  text-align: center;
+  color: var(--brand);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 8px 0 0;
+}
+
+/* Tablet / mobile: single column */
+@media (max-width: 991.98px) {
+  .fb-layout { grid-template-columns: 1fr; gap: 24px; }
+  .fb-side { padding-top: 0; gap: 24px; }
+}
+@media (max-width: 575.98px) {
+  .fb-title { margin-left: 0; }
+  .fb-card { padding: 38px 18px 24px; }
+}

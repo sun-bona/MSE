@@ -1,4 +1,7 @@
 import { FaRegLightbulb, FaBullseye } from 'react-icons/fa';
+import '../../styles/mission-vision.css';
+
+
 const visionMission = {
   breadcrumb: 'ABOUT US | Vision Mission & Core Value',
   title: 'Vision Mission & Core Value',

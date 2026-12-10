@@ -10,6 +10,7 @@ import CareerPage from './page/CareerPage.jsx';
 import SiteMapPage from './page/SiteMapPage.jsx';
 import MissionVisionPage from './page/AboutSubPage/MissionVisionPage.jsx';
 import NotFound from './page/NotFound.jsx';
+import MseBrandingPage from './page/AboutSubPage/MseBrandingPage.jsx';
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
         <Route path="page/contact-us" element={<ContactPage />} />
         <Route path="page/site-map" element={<SiteMapPage />} />
         <Route path="about-us/mission-vision" element={<MissionVisionPage />} />
+        <Route path="about-us/futaba-branding" element={<MseBrandingPage />} />
         <Route path=":section/:slug" element={<SectionPage />} />
         <Route path="*" element={<NotFound />} />
       </Route>

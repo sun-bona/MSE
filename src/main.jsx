@@ -8,7 +8,6 @@ import './styles/header.css';
 import './styles/home.css';
 import './styles/footer.css';
 import './styles/forms.css';
-import './styles/mission-vision.css';
 import App from './App.jsx';
 
 ReactDOM.createRoot(document.getElementById('root')).render(

@@ -17,6 +17,7 @@ export default function NavMenu() {
         <Navbar.Brand as={Link} to={`/${lang}/home`} className="brand">
           <img src={siteInfo.logo} alt={siteInfo.name} />
         </Navbar.Brand>
+        <h4 className="brand-title text-primary-emphasis fw-bold pt-2">{siteInfo.name}</h4>
         <Navbar.Toggle aria-controls="main-menu" />
         <Navbar.Collapse id="main-menu">
           <Nav className="ms-auto">
