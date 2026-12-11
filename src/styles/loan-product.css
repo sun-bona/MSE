@@ -1,0 +1,82 @@
+.lp-page {
+  background: var(--bg-soft);
+  padding: 20px 0 80px;
+  font-family: var(--font-body);
+}
+
+.lp-breadcrumb {
+  color: var(--brand);
+  font-size: .95rem;
+  margin: 0;
+  padding-bottom: 10px;
+  border-bottom: 1.5px dashed var(--brand);
+}
+
+.lp-title {
+  color: var(--brand);
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin: 24px 0 36px 24px;
+}
+
+.lp-intro {
+  color: #222;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin: 0 0 28px;
+}
+
+/* Tab buttons: three equal cells, active one is lighter */
+.lp-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+}
+.lp-tab {
+  border: 0;
+  padding: 18px 10px;
+  font-family: inherit;
+  font-size: 1.1rem;
+  color: #fff;
+  background: var(--brand);
+  cursor: pointer;
+  transition: background .2s;
+}
+.lp-tab:hover { background: var(--brand-dark); }
+.lp-tab.active,
+.lp-tab.active:hover {
+  background: color-mix(in srgb, var(--brand) 55%, #fff);
+}
+.lp-tab:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+
+/* Content under the tabs */
+.lp-panel { padding: 8px 0 0; }
+.lp-section { margin-bottom: 14px; }
+.lp-heading {
+  color: #222;
+  font-size: 1.05rem;
+  font-weight: 400;
+  margin: 6px 0 0;
+}
+.lp-heading.highlight { color: var(--brand); }
+.lp-panel ul {
+  margin: 0;
+  padding-left: 3.4rem;
+}
+.lp-panel li {
+  color: #222;
+  font-size: 1.05rem;
+  line-height: 1.9;
+}
+.lp-panel a { text-decoration: none; }
+.lp-panel a:hover { text-decoration: underline; }
+
+/* The "how to apply" tab has no heading, so add space above the list */
+.lp-section:first-child > ul:first-child { padding-top: 22px; }
+
+@media (max-width: 767.98px) {
+  .lp-title { font-size: 1.5rem; margin: 20px 0 24px 0; }
+  .lp-tab { font-size: .9rem; padding: 14px 4px; }
+  .lp-panel ul { padding-left: 1.6rem; }
+  .lp-panel li { word-break: break-word; }
+}

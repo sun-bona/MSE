@@ -19,6 +19,8 @@ import CEOMessagePage from './page/AboutSubPage/CEOMessagePage.jsx';
 import ManagementPage from './page/AboutSubPage/ManagementPage.jsx';
 import OrganizationChartPage from './page/AboutSubPage/OrganizationChartPage.jsx';
 import AwardsLicensesPage from './page/AboutSubPage/AwardsLicensesPage.jsx';
+import BusinessLoanPage from './page/Product/BusinessLoanPage.jsx';
+import HousingLoanPage from './page/Product/HousingLoanPage.jsx';
 
 export default function App() {
   return (
@@ -43,6 +45,8 @@ export default function App() {
         <Route path="about-us/management" element={<ManagementPage />} />
         <Route path="about-us/organization-chart" element={<OrganizationChartPage />} />
         <Route path="about-us/awards-licenses" element={<AwardsLicensesPage />} />
+        <Route path="product/business-loans" element={<BusinessLoanPage />} />
+        <Route path="product/housing-loans" element={<HousingLoanPage /> }/>
         {/* <Route path=":section/:slug" element={<SectionPage />} /> */}
         <Route path="*" element={<NotFound />} />
       </Route>

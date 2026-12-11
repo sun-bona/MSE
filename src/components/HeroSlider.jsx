@@ -14,7 +14,17 @@ export default function HeroSlider() {
       <Carousel activeIndex={index} onSelect={setIndex} interval={4500} fade indicators={false}>
         {heroSlides.map((s, i) => (
           <Carousel.Item key={s.title.en}>
-            <div className={`hero-slide hero-slide-${i % 3}`}>
+            <div className={`hero-slide hero-slide-${i % 3}`}
+            style={
+                s.image
+                  ? {
+                      backgroundImage: `linear-gradient(90deg, rgba(0,0,0,.55), rgba(0,0,0,.1)), url(${s.image})`,
+                      backgroundSize: 'cover',
+                      backgroundPosition: 'center',
+                    }
+                  : undefined
+              }
+            >
               <div className="container h-100 d-flex align-items-center">
                 <div className="hero-caption">
                   <h2>{t(s.title)}</h2>

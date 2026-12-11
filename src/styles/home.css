@@ -4,7 +4,7 @@
 .hero-slide-0 { background: linear-gradient(110deg, #08457b, #0b5ea8 60%, #3b8fd6); }
 .hero-slide-1 { background: linear-gradient(110deg, #1d6b3a, #2f9a58 60%, #7cc58f); }
 .hero-slide-2 { background: linear-gradient(110deg, #a8480b, #e8731a 60%, #f4b06d); }
-.hero-caption h2 { font-size: 2.4rem; font-weight: 700; text-shadow: 0 2px 6px rgba(0,0,0,.3); }
+.hero-caption h2 { padding-left: 30px; font-size: 2.4rem; font-weight: 700; text-shadow: 0 2px 6px rgba(0,0,0,.3); }
 .hero-tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: -42px; position: relative; z-index: 5; padding: 0; }
 .hero-tabs button {
   flex: 1 1 130px; border: 0; padding: 10px 8px; font-size: .85rem; color: #fff;
@@ -39,6 +39,6 @@
 
 @media (max-width: 767.98px) {
   .hero-slide { height: 260px; }
-  .hero-caption h2 { font-size: 1.5rem; }
+  .hero-caption h2 { font-size: 1.5rem; padding-left: 35px;}
   .hero-tabs { margin-top: 0; }
 }

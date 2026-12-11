@@ -1,14 +1,21 @@
 const IMG = 'https://www.futabamfi.com.kh/files/home_image/';
 
+import img1 from '../assets/images/slides/img1.jpg';
+import img2 from '../assets/images/slides/img2.jpg';
+import img3 from '../assets/images/slides/img3.jpg';
+import img4 from '../assets/images/slides/img4.jpg';
+import img5 from '../assets/images/slides/img5.jpg';
+import img6 from '../assets/images/slides/img6.jpg';
+
 // Hero slider titles come from the original site. Slide photos were not
 // available from the page text, so each slide uses a brand gradient (see README).
 export const heroSlides = [
-  { title: { kh: 'ឥណទាននិយោជិត', en: 'Employee Loan' }, path: 'product/employee-loan-' },
-  { title: { kh: 'ឥណទានកសិកម្ម', en: 'Agriculture Loan' }, path: 'product/agriculture-loans' },
-  { title: { kh: 'កម្ចីគ្មានទ្រព្យធានា', en: 'Unsecured Loan' }, path: 'product/consumption-loans' },
-  { title: { kh: 'ពានរង្វាន់', en: 'Awards' }, path: 'about-us/awards-licenses' },
-  { title: { kh: 'ប្រកាសការងារ', en: 'Job Announcement' }, path: 'career' },
-  { title: { kh: 'ឥណទានអាជីវកម្ម', en: 'Business Loan' }, path: 'product/business-loans' },
+  { title: { kh: 'ឥណទាននិយោជិត', en: 'Employee Loan' }, path: 'product/employee-loan-', image: img1 },
+  { title: { kh: 'ឥណទានកសិកម្ម', en: 'Agriculture Loan' }, path: 'product/agriculture-loans', image: img2 },
+  { title: { kh: 'កម្ចីគ្មានទ្រព្យធានា', en: 'Unsecured Loan' }, path: 'product/consumption-loans', image: img3 },
+  { title: { kh: 'ពានរង្វាន់', en: 'Awards' }, path: 'about-us/awards-licenses', image: img4 },
+  { title: { kh: 'ប្រកាសការងារ', en: 'Job Announcement' }, path: 'career', image: img5 },
+  { title: { kh: 'ឥណទានអាជីវកម្ម', en: 'Business Loan' }, path: 'product/business-loans', image: img6 },
 ];
 
 export const homePanels = [
