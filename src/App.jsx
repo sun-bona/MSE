@@ -19,14 +19,14 @@ import CEOMessagePage from './page/AboutSubPage/CEOMessagePage.jsx';
 import ManagementPage from './page/AboutSubPage/ManagementPage.jsx';
 import OrganizationChartPage from './page/AboutSubPage/OrganizationChartPage.jsx';
 import AwardsLicensesPage from './page/AboutSubPage/AwardsLicensesPage.jsx';
-import BusinessLoanPage from './page/Product/BusinessLoanPage.jsx';
-import HousingLoanPage from './page/Product/HousingLoanPage.jsx';
-import AgricultureLoanPage from './page/Product/AgricultureLoanPage.jsx';
-import ConsumptionLoanPage from './page/Product/ConsumptionLoanPage.jsx';
-import EducationLoanPage from './page/Product/EducationLoanPage.jsx';
-import EmployeeLoanPage from './page/Product/EmployeeLoanPage.jsx';
-import StaffLoanPage from './page/Product/StaffLoanPage.jsx';
-import VehicleAndEquipmentLoanPage from './page/Product/VehicleAndEquipmentLoanPage.jsx';
+import BusinessLoanPage from './page/ProductSubPage/BusinessLoanPage.jsx';
+import HousingLoanPage from './page/ProductSubPage/HousingLoanPage.jsx';
+import AgricultureLoanPage from './page/ProductSubPage/AgricultureLoanPage.jsx';
+import ConsumptionLoanPage from './page/ProductSubPage/ConsumptionLoanPage.jsx';
+import EducationLoanPage from './page/ProductSubPage/EducationLoanPage.jsx';
+import EmployeeLoanPage from './page/ProductSubPage/EmployeeLoanPage.jsx';
+import StaffLoanPage from './page/ProductSubPage/StaffLoanPage.jsx';
+import VehicleAndEquipmentLoanPage from './page/ProductSubPage/VehicleAndEquipmentLoanPage.jsx';
 
 export default function App() {
   return (
