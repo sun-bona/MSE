@@ -24,7 +24,7 @@ export const navItems = [
       { label: { kh: 'ឥណទានកសិកម្ម', en: 'Agriculture Loans' }, path: 'product/agriculture-loans' },
       { label: { kh: 'ឥណទានប្រើប្រាស់ផ្ទាល់ខ្លួន', en: 'Consumption Loans' }, path: 'product/consumption-loans' },
       { label: { kh: 'ឥណទានសិក្សា', en: 'Education Loan' }, path: 'product/education-loan' },
-      { label: { kh: 'ឥណទាននិយោជិត', en: 'Employee Loan' }, path: 'product/employee-loan-' },
+      { label: { kh: 'ឥណទាននិយោជិត', en: 'Employee Loan' }, path: 'product/employee-loan' },
       { label: { kh: 'ឥណទានបុគ្គលិក', en: 'Staff Loan' }, path: 'product/staff-loan' },
       { label: { kh: 'ឥណទានយានយន្ត និងបរិក្ខារប្រើប្រាស់', en: 'Vehicle and Equipment Loan' }, path: 'product/vehicle-and-equipment-loan' },
     ],

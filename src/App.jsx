@@ -21,6 +21,12 @@ import OrganizationChartPage from './page/AboutSubPage/OrganizationChartPage.jsx
 import AwardsLicensesPage from './page/AboutSubPage/AwardsLicensesPage.jsx';
 import BusinessLoanPage from './page/Product/BusinessLoanPage.jsx';
 import HousingLoanPage from './page/Product/HousingLoanPage.jsx';
+import AgricultureLoanPage from './page/Product/AgricultureLoanPage.jsx';
+import ConsumptionLoanPage from './page/Product/ConsumptionLoanPage.jsx';
+import EducationLoanPage from './page/Product/EducationLoanPage.jsx';
+import EmployeeLoanPage from './page/Product/EmployeeLoanPage.jsx';
+import StaffLoanPage from './page/Product/StaffLoanPage.jsx';
+import VehicleAndEquipmentLoanPage from './page/Product/VehicleAndEquipmentLoanPage.jsx';
 
 export default function App() {
   return (
@@ -47,6 +53,12 @@ export default function App() {
         <Route path="about-us/awards-licenses" element={<AwardsLicensesPage />} />
         <Route path="product/business-loans" element={<BusinessLoanPage />} />
         <Route path="product/housing-loans" element={<HousingLoanPage /> }/>
+        <Route path="product/agriculture-loans" element={<AgricultureLoanPage /> }/>
+        <Route path="product/consumption-loans" element={<ConsumptionLoanPage /> }/>
+        <Route path="product/education-loan" element={<EducationLoanPage /> }/>
+        <Route path="product/employee-loan" element={ <EmployeeLoanPage /> }/>
+        <Route path="product/staff-loan" element={ <StaffLoanPage /> }/>
+        <Route path="product/vehicle-and-equipment-loan" element={ <VehicleAndEquipmentLoanPage /> }/>
         {/* <Route path=":section/:slug" element={<SectionPage />} /> */}
         <Route path="*" element={<NotFound />} />
       </Route>
